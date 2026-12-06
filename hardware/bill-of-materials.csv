@@ -1,0 +1,39 @@
+Category,Item,Qty,Vendor,Unit price (USD),Link
+Compute Nodes,Raspberry Pi 5 (8 GB),24,,already in lab stock,
+Compute Nodes,NVIDIA Jetson Orin Nano Developer Kit (8 GB),8,,already in lab stock,
+Compute Nodes,AUP PYNQ-Z2 FPGA board,8,,already in lab stock,
+Networking & Comms,48 Port Gigabit switch: Ubiquiti Networks,1,bhphotovideo,1099.95,https://www.bhphotovideo.com/c/product/1519057-REG/ubiquiti_networks_usw_pro_48_poe_configurable_gigabit_layer2_and.html
+Master Node,"Raspberry Pi 5 (8 GB), master node",1,sparkfun,80.00,https://www.sparkfun.com/raspberry-pi-5-8gb.html
+Monitor Node,"Raspberry Pi 5 (8 GB), monitoring node",1,sparkfun,80.00,https://www.sparkfun.com/raspberry-pi-5-8gb.html
+"Rack Frame, Rack Mount, Shelf and Accessories","UCTRONICS 19"" 1U Rackmount for Raspberry Pi, SSD Bracket for Any 2.5"" SSDs, Hold Up to 5 Raspberry Pi 5/4B Boards, Front-Removable with Captive Screws",6,amazon,59.99,https://www.amazon.com/dp/B09STTXWZZ
+"Rack Frame, Rack Mount, Shelf and Accessories","Rocstor SolidRack Open Frame 4-Post Adjustable Depth Rack (Black, 42 RU)",1,bhphotovideo,439.95,https://www.bhphotovideo.com/c/product/1792351-REG/rocstor_y10e025_b1_solidrack_42u_4_post_adjustable.html
+"Rack Frame, Rack Mount, Shelf and Accessories",Pyle Pro 1 RU Server Rack Shelves (Set of 2),2,bhphotovideo,42.99,https://www.bhphotovideo.com/c/product/1697785-REG/pyle_pro_plrstn14ux2_1u_server_rack_shelves.html
+"Rack Frame, Rack Mount, Shelf and Accessories","KKSB Din Rail Clip Mount Bracket for Nvidia Jetson Nano Dev Kit, Orin and Xavier NX - Multiple Clip Fixing Positions",16,amazon,15.90,https://www.amazon.com/dp/B0CQ5J6CPS
+"Rack Frame, Rack Mount, Shelf and Accessories",DIN Rail Mounting Bracket | Rack Mount DIN Rail Kit Rack Ears DIN Rail Slotted Aluminum Alloy Oxidation Length 17 Inch Width 35mm Height 7.5mm,4,amazon,19.99,https://www.amazon.com/dp/B08F4WQX1Z
+Storage,Samsung 4TB T9 Portable SSD (Black),1,bhphotovideo,319.99,https://www.bhphotovideo.com/c/product/1787602-REG/samsung_mu_pg4t0b_am_4tb_t9_portable_ssd.html
+Storage,Samsung 1TB 990 PRO PCIe 4.0 x4 M.2 Internal SSD,8,bhphotovideo,99.99,https://www.bhphotovideo.com/c/product/1726547-REG/samsung_mz_v9p1t0b_am_1tb_990_pro_pcie.html
+Storage,Raspberry Pi SSD Kit for Raspberry Pi - 256GB,26,sparkfun,40.00,https://www.sparkfun.com/raspberry-pi-ssd-kit-for-raspberry-pi-256gb.html
+Storage,MicroSD Cards-32GB for Pynq boards,8,,already in lab stock,
+Cables and Cable Management,"Cat-6 Ethernet Cable: Pearstone Cat 6 Snagless Network Patch Cable (Red, 3')",20,bhphotovideo,2.49,https://www.bhphotovideo.com/c/product/1667634-REG/pearstone_cat6_s03r_cat6_snagless_patch_cable.html
+Cables and Cable Management,"Pearstone Cat 6 Snagless Network Patch Cable (Yellow, 1')",20,bhphotovideo,1.99,https://www.bhphotovideo.com/c/product/1667629-REG/pearstone_cat6_s01y_cat6_snagless_patch_cable.html
+Cables and Cable Management,TP-Link UE306 USB 3.0 Type-A to Gigabit Ethernet Network Adapter,4,bhphotovideo,10.99,https://www.bhphotovideo.com/c/product/1669836-REG/tp_link_ue306_usb_3_0_to_gigabit.html
+Cables and Cable Management,"Pearstone High-Speed HDMI Cable with Ethernet (Black, 15')",4,bhphotovideo,,https://www.bhphotovideo.com/c/product/751037-REG/Pearstone_hda_115_Standard_Series_HDMI_to.html
+Cables and Cable Management,Micro-HDMI to HDMI cable,4,bhphotovideo,19.95,https://www.bhphotovideo.com/c/product/1672760-REG/proam_usa_hdcbl15d_15_micro_hdmi_cable.html
+Cables and Cable Management,"Type-C to C cable; Belkin BoostCharge Braided USB-C Cable (10', Black)",6,bhphotovideo,9.99,https://www.bhphotovideo.com/c/product/1820499-REG/belkin_cab014bt3mbk_usb_c_to_usb_c_braided.html
+Cables and Cable Management,"210 PCS 8 Inches Reusable Cable Ties, Adjustable Cord Straps, Wire Organizer, Cord Wrap and Hook Loop Cable Management - Black",2,amazon,19.99,https://www.amazon.com/dp/B0DCV9DS5K
+Cables and Cable Management,"Apricorn USB 3.1 Gen 1 Power Adapter Y-Cable (18"")",4,bhphotovideo,,https://www.bhphotovideo.com/c/product/1221967-REG/apricorn_usb3_y_usb3_power_adapter_y_cable.html
+Cables and Cable Management,NICE PURCHASE 250pcs 6 inch Wire Zip Ties Self-locking Plastic Nylon Cable Ties Multicolor Network Wire Plastic Straps Label Mark Tag,4,amazon,,https://www.amazon.com/dp/B07FKPC596
+Cables and Cable Management,Pearstone HDMI Female to HDMI Female Coupler,4,bhphotovideo,,https://www.bhphotovideo.com/c/product/884616-REG/pearstone_hd_afss2_hdmi_female_to_hdmi.html
+Cables and Cable Management,"KUNLUN 5 Pack Short Extension Cord, 3 Prong 8-Inch Small Extension Cord Outlet Saver 16AWG/13A for Indoor Outdoor Use, NEMA 5-15P to NEMA 5-15R Power Extension Cable",7,amazon,12.99,https://www.amazon.com/dp/B0CMQQ7LHZ
+Power & Cooling,Tripp Lite 1920W Single-Phase Switched Power Distributer,2,bhphotovideo,812.04,https://www.bhphotovideo.com/c/product/1680234-REG/tripp_lite_pdumv20netlx_1_9kw_single_phase_switched_pdu.html
+Power & Cooling,Cooler:Raspberry PI 5,32,sparkfun,5.00,https://www.sparkfun.com/raspberry-pi-active-cooler.html
+Power & Cooling,Cooler:Pynq Z2-FPGA,8,sparkfun,5.00,https://www.sparkfun.com/raspberry-pi-4-case-fan.html
+Power & Cooling,[UL listed] 12V 3A Power Supply with 5.5x2.1mm DC Plug for LED Lighting (12V 36W - Black),8,amazon,9.99,https://www.amazon.com/dp/B09J25Y4LW
+Power & Cooling,"Waveshare Official Cooling Fan - Speed-Adjustable, Compatible with Jetson Orin Nano and Orin NX",8,amazon,,https://www.amazon.com/dp/B0C1TYVDTF
+Power & Cooling,Pyle Pro PFN41 4-Fan Rackmount Cooling System,4,bhphotovideo,,https://www.bhphotovideo.com/c/product/1399822-REG/pyle_pro_pfn41_19_rack_mount_with.html
+Power & Cooling,Raspberry Pi 27W USB-C PD Power Supply - Black,26,sparkfun,12.00,https://www.sparkfun.com/raspberry-pi-27w-usb-c-pd-power-supply-black.html
+Miscellaneous,Monitors; Dell,1,,already in lab stock,
+Miscellaneous,Auray DLED6-RM Rackmount Dual 6-LED Gooseneck Lights,2,bhphotovideo,,https://www.bhphotovideo.com/c/product/1395811-REG/auray_dled6_rm_rack_mount_dual_6.html
+Miscellaneous,Mouse and Keyboard; Logitech Pebble 2 Wireless Keyboard and Mouse Combo (Tonal White),2,bhphotovideo,49.99,https://www.bhphotovideo.com/c/product/1786576-REG/logitech_920_012198_pebble_2_wireless_keyboard.html
+Miscellaneous,Desk-Mat for Keyboard and Mouse; Logitech Studio Series Desk Mat (Lilac),1,bhphotovideo,19.99,https://www.bhphotovideo.com/c/product/1851698-REG/logitech_956_000148_studio_series_desk_mat.html
+Temperature/Humidity Sensor,TEMPerHUM PC Sensor PC USB Hygrometer and Thermometer-Golden Blue,2,amazon,,https://www.amazon.com/dp/B00J3S336S
